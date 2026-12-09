@@ -23,3 +23,4 @@ export function getTodoPriority(text) {
   
   return 'low';
 }
+getTodoPriority("test object")
